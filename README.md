@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-## 👋 About Me
-
 I’m **Shashankgowda G K**, an MCA student with a strong interest in **Artificial Intelligence, Machine Learning, and Software Development**.
 
 * 🎓 **Education:** MCA Student | BCA Graduate
