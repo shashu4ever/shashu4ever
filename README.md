@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**shashu4ever/shashu4ever** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Shashankgowda G K**, an MCA student and **Aspiring AI/ML Engineer**.
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+- **Languages:** Python, C, JavaScript
+- **AI/ML:** Machine Learning, TensorFlow, Keras, OpenCV, MediaPipe
+- **Web:** HTML, CSS, React.js, React Native, Django, Bootstrap
+- **Database:** SQL, MySQL, Firebase
+- **Tools:** Git, GitHub, VS Code, Jupyter, Anaconda
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- 🤖 Facial Emotion Detection
+- 🫀 Organ Donation Management System
+- 🛡️ VigilNetra – AI Fraud Detection
+- 📱 AI Attendance Scanner
+
+### 🎯 Goal
+**Aspiring AI/ML Engineer | Building practical solutions with AI & modern technologies.**
