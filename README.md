@@ -1,19 +1,12 @@
 ## Hi there 👋
 
-I'm **Shashankgowda G K**, an MCA student and **Aspiring AI/ML Engineer**.
+## 👋 About Me
 
-### 🛠️ Skills
-- **Languages:** Python, C, JavaScript
-- **AI/ML:** Machine Learning, TensorFlow, Keras, OpenCV, MediaPipe
-- **Web:** HTML, CSS, React.js, React Native, Django, Bootstrap
-- **Database:** SQL, MySQL, Firebase
-- **Tools:** Git, GitHub, VS Code, Jupyter, Anaconda
+I’m **Shashankgowda G K**, an MCA student with a strong interest in **Artificial Intelligence, Machine Learning, and Software Development**.
 
-### 🚀 Projects
-- 🤖 Facial Emotion Detection
-- 🫀 Organ Donation Management System
-- 🛡️ VigilNetra – AI Fraud Detection
-- 📱 AI Attendance Scanner
-
-### 🎯 Goal
-**Aspiring AI/ML Engineer | Building practical solutions with AI & modern technologies.**
+* 🎓 **Education:** MCA Student | BCA Graduate
+* 💻 **Programming:** Python, C
+* 🤖 **Focus Areas:** Artificial Intelligence & Machine Learning
+* 🚀 **Interests:** Building practical and technology-driven solutions
+* 🌱 **Currently Learning:** AI, ML, Deep Learning & Modern Technologies
+* 🎯 **Career Goal:** Aspiring AI/ML Egithub ngineer focused on developing practical solutions to real-world problems.
