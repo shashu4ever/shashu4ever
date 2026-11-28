@@ -48,4 +48,6 @@
   <a href="mailto:shashankgowdagk@gmail.com">
     <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100§ion=footer" width="100%" alt="Footer Wave" />
 </p>
