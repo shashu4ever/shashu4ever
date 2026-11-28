@@ -35,13 +35,6 @@
 
 ---
 
-<!-- 3D-Style Tech Stack Icons -->
-<h3 align="center">🛠️ Tech Stack</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,pytorch,git,github,docker&theme=dark" alt="Tech Stack" />
-</p>
-
----
 
 <!-- Connect Links -->
 <h3 align="center">🌐 Connect With Me</h3>
