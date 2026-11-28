@@ -1,8 +1,7 @@
-<!-- Professional Name Header -->
-<div align="center">
-  <h1>Shashankgowda G K</h1>
-  <p><strong>AI/ML & Python Backend Developer</strong> · MCA Candidate · Bengaluru, India</p>
-</div>
+<!-- 3D Animated Name -->
+<p align="center">
+  <img src="./name-3d.svg" width="100%" alt="Shashankgowda G K" />
+</p>
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
@@ -52,13 +51,4 @@
 <h3 align="center">Tech Stack</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,fastapi,pytorch,opencv,postgres,docker,git,github&theme=dark" alt="Tech Stack" />
-</p>
-
----
-
-<!-- GitHub Metrics -->
-<h3 align="center">GitHub Activity</h3>
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shashu4ever&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashu4ever&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" />
 </p>
