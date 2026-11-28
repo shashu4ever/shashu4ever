@@ -1,11 +1,12 @@
-<!-- 3D Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200§ion=header&text=Shashankgowda%20G%20K&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MCA%20Candidate%20%7C%20AI%2FML%20%26%20Backend%20Developer&descAlignY=56&descSize=17" width="100%" alt="Header Banner" />
-</p>
+<!-- Professional Name Header -->
+<div align="center">
+  <h1>Shashankgowda G K</h1>
+  <p><strong>AI/ML & Python Backend Developer</strong> · MCA Candidate · Bengaluru, India</p>
+</div>
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8¢er=true&vCenter=true&width=540&lines=Artificial+Intelligence+%26+Machine+Learning;Python+Backend+%26+Computer+Vision;Building+Scalable%2C+Real-World+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=1200&color=38BDF8¢er=true&vCenter=true&width=520&lines=Artificial+Intelligence+%26+Machine+Learning;Python+Backend+%26+Computer+Vision;Building+Scalable%2C+Real-World+Solutions" alt="Typing SVG" />
 </p>
 
 <!-- Quick Connect Badges -->
